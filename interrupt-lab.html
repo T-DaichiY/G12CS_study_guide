@@ -274,7 +274,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pill{border:1px solid var(--edge)} .pill.solid{background:var(--accent);color:var(--on-accent)}
 button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
-<div class="langbar"><div class="langin"><span class="brand">CAMBRIDGE 9618 · TOPIC 16</span><div class="seg" role="group" aria-label="Topic"><span class="cap">Topic</span><button id="tp-intr" aria-pressed="true">Interrupts</button><button id="tp-states" aria-pressed="false">States</button><button id="tp-sched" aria-pressed="false">Scheduling</button><button id="tp-algo" aria-pressed="false">Algorithms</button><button id="tp-mem" aria-pressed="false">Memory</button><button id="tp-trans" aria-pressed="false">Translation</button></div>
+<div class="langbar"><div class="langin"><span class="brand">CAMBRIDGE 9618 · TOPIC 16</span><div class="seg" role="group" aria-label="Topic"><span class="cap">Topic</span><button id="tp-intr" aria-pressed="true"><span class="tno ga">16.1.3</span> <span class="tnm">Interrupts</span></button><button id="tp-states" aria-pressed="false"><span class="tno ga">16.1.3</span> <span class="tnm">States</span></button><button id="tp-sched" aria-pressed="false"><span class="tno ga">16.1.3</span> <span class="tnm">Scheduling</span></button><button id="tp-algo" aria-pressed="false"><span class="tno ga">16.1.3</span> <span class="tnm">Algorithms</span></button><button id="tp-mem" aria-pressed="false"><span class="tno ga">16.1.4–6</span> <span class="tnm">Memory</span></button><button id="tp-trans" aria-pressed="false"><span class="tno gc">16.3</span> <span class="tnm">Translation</span></button></div>
 <div class="seg" role="group" aria-label="Language"><span class="cap">Language</span><button id="lg-en" data-l="en" aria-pressed="true">English</button><button id="lg-ja" data-l="ja" aria-pressed="false">日本語</button><button id="lg-zh" data-l="zh" aria-pressed="false">中文</button><button id="lg-th" data-l="th" aria-pressed="false">ไทย</button></div></div></div>
 <div id="intro">
 <div class="v-en" id="ven" lang="en">
@@ -10724,3 +10724,8 @@ header h1 em{color:var(--accent-ink)}
 .langin .seg .cap{display:none}
 .langin .seg button{padding-left:11px;padding-right:11px}
 </style>
+
+<style id="topicnos">.langin .seg button[id^="tp-"]{display:inline-flex;flex-direction:column;align-items:center;gap:3px;padding-top:5px;padding-bottom:5px;line-height:1.2}
+.tno{font-family:var(--f-mono),monospace;font-size:13px;font-weight:700;padding:1px 8px;border-radius:6px;white-space:nowrap}
+.tno.ga{background:#dbe7fb;color:#1d4491}.tno.gc{background:#d5f0e6;color:#14604a}
+@media (max-width:600px){.langin .seg button[id^="tp-"]{padding-left:6px;padding-right:6px}}</style>
